@@ -1,0 +1,6 @@
+{
+  "name": "Homage Logistics",
+  "description": "Modern courier and logistics management platform connecting Shops, Dispatchers, and Riders with central dispatch workflow, COD reconciliation, rider wallets, and daily closing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
